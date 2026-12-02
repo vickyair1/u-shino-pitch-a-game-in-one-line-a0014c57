@@ -3,6 +3,10 @@
 The program stores one fixed sentence in a UTF-8 text file so the
 submission can be graded on that line alone. Everything here relies
 only on the standard library and behaves identically on every run.
+
+The pitch: EXHIBIT A — the player is the murder weapon, tampering with
+its own evidence (prints, blood, forensics) to convict its wielder
+before the court melts it down.
 """
 
 from __future__ import annotations
@@ -13,7 +17,7 @@ from pathlib import Path
 # The pitch itself, split across adjacent literals for readability.
 PITCH_LINE = (
     "EXHIBIT A: you're the murder weapon — plant prints, hide blood, "
-    "survive cross-examination until the jury convicts the hands that held you."
+    "fool the forensics: convict the hands that held you, or be melted down."
 )
 
 # Name of the artifact expected by the grader.

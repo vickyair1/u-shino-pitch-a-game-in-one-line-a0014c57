@@ -8,9 +8,9 @@ An entry for [make.fun's "Pitch a Game in One Line" bounty](https://make.fun/bou
 
 ## The line
 
-> EXHIBIT A: you're the murder weapon — plant prints, hide blood, survive cross-examination until the jury convicts the hands that held you.
+> EXHIBIT A: you're the murder weapon — plant prints, hide blood, fool the forensics: convict the hands that held you, or be melted down.
 
-138 characters. The name places the game in a courtroom instantly, and the role is the twist: the player is not the detective or the lawyer but the evidence itself. The middle is the play — plant prints to choose whose fingerprints the weapon carries, hide blood to choose what forensics finds, survive cross-examination while the weapon is passed and argued over in open court. The verdict is the win condition, stated from the weapon's point of view: convict the hands that held you.
+135 characters. The name places the game in a courtroom instantly, and the role is the twist: the player is not the detective or the lawyer but the evidence itself. The middle is the play — plant prints to choose whose fingerprints the weapon carries, hide blood to choose what the lab finds, fool the forensics who read the weapon like a witness. After the colon come the stakes, stated from the weapon's point of view: convict the hands that held you, or be melted down — the real fate of a murder weapon once the case closes.
 
 ## How it works
 
